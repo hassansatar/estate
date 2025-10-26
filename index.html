@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+      .whitecon {
+         width: 100%;
+         height: 70px;
+         background-color: white;
+      }
+
+      .contain1 {
+         width: 100%;
+         height: 370px;
+         background-image: url(image/background.jpg);
+         background-repeat: no-repeat;
+         background-position: center;
+         background-size: cover;
+         padding: 15px; 
+         padding-top: 100px;
+      }
+
+      button {
+      background-color: gold;
+      padding: 15px 25px;
+      cursor: pointer;
+      border: none;
+      color: white;
+      }
+
+      .but {
+      background-color: black;
+      padding: 15px 25px;
+      cursor: pointer;
+      border: none;
+      color: white;
+      }
+ 
+      .gold {
+         color: gold;
+      }
+
+      .text1 {
+         text-align: center;
+      }
+
+      .blue {
+         width: 100%;
+         height: 530;
+         background-image: url(image/background2.jpg);
+         background-repeat: no-repeat;
+         background-position: center;
+         background-size: cover;
+         padding: 22px ;
+         margin-top: 40px;
+      }
+
+      .curve {
+         border-radius: 15px;
+      }
+
+      .blue2 {
+         width: 100%;
+         height: 750px;
+         background-image: url(image/background3.jpg);
+         background-repeat: no-repeat;
+         background-position: center;
+         background-size: cover;
+         padding: 20px;
+         margin-top: 40px;
+      }
+
+      .box1 {
+         width: 100%;
+         height: 500px;
+         background-image: url(image/estate.jpg);
+         background-repeat: no-repeat;
+         background-position: center;
+         background-size: cover;
+         position: relative;
+         margin-top: 15px;
+      }
+
+      .box {
+         width: 400px;
+         height: 200px;
+         background-color: white;
+         padding: 10px;
+         position: absolute;
+         bottom: 0%;
+         right: 0%;
+      }
+
+      .boxtext1 {
+         margin-left: 30px;
+         margin-top: 45px;
+         font-size: 25px;
+      }
+
+      .boxtext2 {
+         margin-left: 30px;
+         margin-top: 20px;
+         font-size: 17px;
+      }
+
+      .longcontain {
+         width: 100%;
+         height: 1050px;
+         background-color: rgb(31, 6, 51);
+         justify-content: center;
+         align-items: center;
+         display: flex;
+         flex-direction: column;
+         padding-top: 30px;
+         padding: 20px;
+      }
+
+      .roundbox1 {
+         width: 160px;
+         height: 160px;
+         background-color: white;
+         border-style:double;
+         border-width: 10px;
+         border-color: gold;
+         border-radius: 90px;
+      }
+
+      .roundboxtext1 {
+         color: white;
+         text-align: center;
+      }
+
+      .roundboxtext2 {
+         color: white;
+         text-align: center;
+      
+      }
+
+      .insideboxtext {
+         text-align: center;
+         margin-top: 40px;
+         font-size:large;
+      }
+
+      .insideboxtext2 {
+         text-align: center;
+         margin-bottom: 30px;
+         font-size:small;
+      }
+
+      .portcontainer {
+         width: 100%;
+         height: 800px;
+         background-image: url(image/background3.jpg);
+         background-repeat: no-repeat;
+         background-position: center;
+         background-size: cover;
+         padding-top: 30px;
+         padding-left: 25px;
+         padding-right: 25px;
+         padding: 20px;
+      }
+
+      .portbox {
+         width: 100%;
+         height: 420px;
+         background-image: url(image/estate1.jpg);
+         background-repeat: no-repeat;
+         background-position: center;
+         background-size: cover;
+         border-radius: 10px;
+         margin-top: 20px;
+      }
+
+      .portbox1 {
+         width: 400px;
+         height: 100px;
+         background-color: white;
+         border-radius: 10px;
+         margin-left: 25px;
+         padding-left: 20px;
+         padding-top: 20px;
+      }
+
+      .uscontainer {
+         width: 100%;
+         height: 1950px;
+         background-color: rgb(251, 252, 253);
+         padding-top: 0px;
+         padding-left: 25px;
+         padding-right: 25px;
+      }
+
+      .usbox1 {
+         width: 400px;
+         height: 200px;
+         background-image: url(image/estate2.jpg);
+         background-repeat: no-repeat;
+         background-position: center;
+         background-size: cover;
+         border-radius: 10px;
+         border-color: gold;
+         border-right-style: 40px;
+         border-width: 20px;
+         border-left-width: 0px;
+         border-top-width: 0px;
+         border-style:solid;
+      }
+
+      .video1 {
+         border-radius: 10px;
+         margin-top: 120px;
+         margin-left: 40px;
+      }
+
+      .but21 {
+      background-color: gold;
+      padding: 15px 25px;
+      border-width: 1px;
+      border-style: solid;
+      color: white;
+      }
+
+      .but22 {
+      background-color: white;
+      padding: 15px 25px;
+      border-width: 1px;
+      border-style: solid;
+      color: black;
+      }
+
+      .whychooseus {
+         text-align: center;
+      }
+      
+      .photobox {
+         width: 100%;
+         height: 160px;
+         background-color: white;
+         display: flex
+      
+      }
+
+      .phototext {
+         margin-left: 50px;
+      }
+
+      .longcontain1 {
+         width: 100%;
+         height: 1050px;
+         background-color: rgb(31, 6, 51);
+         justify-content: center;
+         align-items: center;
+         display: flex;
+         flex-direction: column;
+         padding-top: 30px;
+         margin-top: 50px;
+      }
+
+      .smallbox1 {
+         width: 80px;
+         height: 80px;
+         background-color: gold;
+         border-style:double;
+         border-width: 10px;
+         border-color: rgb(212, 211, 203);
+         border-radius: 90px;
+      }
+
+      .classwhite {
+         color: white;
+      }
+
+      .dradrock {
+         width: 100%;
+         height: 770px;
+         background-color: white;
+         padding-top: 30px;
+      }
+
+      .dradrocktext {
+
+         text-align: center;
+      }
+
+      .dradrocktext1 {
+         text-align: center;
+         color: gold;
+      }
+
+      .dradrockbox {
+         width: 100%;
+         height: 550px;
+         background-image: url(image/man.jpg);
+         background-repeat: no-repeat;
+         background-position: center;
+         background-size: cover;
+         border-radius: 10px;
+         position: relative;
+         margin-top: 40px;
+      }
+
+      .dradrockbox2 {
+         width: 100%;
+         height: 150px;
+         background-color: rgb(176, 173, 211);
+         position: absolute;
+         bottom: 0%;
+         border-bottom-right-radius: 10px;
+         border-bottom-left-radius: 10px;
+      }
+
+      .testcontainer {
+         width: 100%;
+         height: 550px;
+         background-color: black;
+         padding: 20px;
+      }
+
+      .testtext {
+         color: white;
+      }
+
+      .testwhite {
+         width: 100%;
+         height: 300px;
+         background-color: white;
+         border-radius: 10px;
+         margin-top: 50px;
+         padding-top: 40px;
+      }
+
+      .insidetestwhite {
+         width: 400px;
+         height: 120px;
+         background-color: white;
+         border-color: gold;
+         border-left-style: 30px;
+         border-width: 8px;
+         border-right-width: 0px;
+         border-top-width: 0px;
+         border-bottom-width: 0px;
+         border-style:solid;
+         margin-left: 40px;
+         padding-left: 20px;
+      }
+
+      .movetext {
+         margin-left: 40px;
+      }
+
+      .movetext1 {
+         color: gold;
+         margin-left: 40px;
+      }
+
+      .movetext2 {
+         font-size: 15px;
+      }
+
+      .ourservicecontainer {
+         width: 100%;
+         height: 600px;
+         background-image: url(image/background2.jpg);
+         background-repeat: no-repeat;
+         background-position: center;
+         background-size: cover;
+         padding: 20px;
+         padding-top: 70px;
+         
+      }
+
+      .ourservicebox {
+         width: 100%;
+         height: 300px;
+         background-color: white;
+         border-color: gold;
+         border-top-style: 30px;
+         border-width: 8px;
+         border-right-width: 0px;
+         border-left-width: 0px;
+         border-bottom-width: 0px;
+         border-style:solid;
+         margin-bottom: 70px;
+      }
+
+      .ourservicetext {
+         margin-left: 20px;
+         font-size: 25px;
+      }
+
+      .ourservicetext1 {
+         margin-left: 20px;
+         font-size: 20px;
+      }
+
+     
+      .lastcontainer {
+         width: 100%;
+         height: auto;
+         background-color: rgba(2, 4, 17, 0.952);
+         padding: 20px;
+         padding-bottom: 80px;
+         padding-top: 80px;
+      }
+
+      .lastinfotext {
+         color: white;
+      }
+
+      .copyright {
+         width: 100%;
+         height: 50px;
+         background-color: rgba(7, 3, 24, 0.726);
+         padding: 20px;
+         color: white;
+      }
+      
+      
+
+      /* Toggle Icon */
+      .menu-toggle {
+      font-size: 28px;
+      cursor: pointer;
+      padding: 15px;
+      background-color: white;
+      width: 100%;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      position: fixed;
+      top: 0;
+      right: 0;
+      z-index: 101;
+      }
+
+      .goldfornav {
+         width: 50px;
+         height: 50px;
+         background-color: gold;
+         border-radius: 5px;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+      }
+
+      .logocontainer {
+         width: 210px;
+         height: 70px;
+         background-color: none;
+         border-radius: 5px;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+      }
+
+      /* Sidebar styling */
+      .sidebar {
+      position: fixed;
+      top: 0;
+      left: -350px;
+      width: 200px;
+      height: 100%;
+      background-color: white;
+      padding: 60px;
+      transition: left 0.5s ease;
+      z-index: 1000;
+      border-right: 4px solid gold;
+      padding-top: 10px;
+      
+      }
+
+      .sidebar.open {
+      left: 0;
+      }
+
+      .logo {
+      margin-top: 10px;   
+      margin-bottom: 10px;
+      display: block;
+      }
+
+      .sidebar-links {
+      list-style: none;
+      padding: 0;
+      }
+
+      .sidebar-links li {
+      text-align: center;
+      margin: 15px 0;
+      }
+
+      .sidebar-links li a {
+      color: #333;
+      text-decoration: none;
+      font-size: 18px;
+      padding-left: 20px;
+      display: flex;
+      transition: 0.3s;
+      }
+
+      .sidebar-links li a:hover,
+      .sidebar-links li a.active {
+      background-color: #444;
+      color: #fff;
+      border-left: 4px solid #0af;
+      }
+
+      /* Main content */
+      .content {
+      padding: 80px 20px;
+      margin-left: 0;
+      transition: margin-left 0.3s ease;
+      }
+
+      .sidebar.open ~ .content {
+      margin-left: 250px;
+      }
+
+      /* Responsive tweaks (optional) */
+      @media (max-width: 600px) {
+      .sidebar.open ~ .content {
+         margin-left: 0;
+      }
+      }
+
+      @media (min-width: 1024px) {
+      .sidebar {
+         left: 0;
+      }
+
+      .menu-toggle {
+         display: none;
+      }
+
+      .content {
+         margin-left: 250px;
+      }
+      }
+   </style>
+
+   
+    <title>Real estates</title>
+</head>
+<body> 
+
+   <div class="menu-toggle" id="menu-toggle">
+     <div class="logocontainer"> <img src="image\logo.jpg" width="140px"></div>
+      <div class="goldfornav">☰</div>
+   </div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="logo"><img src="image\logo.jpg" width="140px"></div>
+    <ul class="sidebar-links">
+      
+      <li><a href="#">Home</a></li><hr>
+      <li><a href="#">About Us</a></li><hr>
+      <li><a href="#">Services</a></li><hr>
+      <li><a href="#">Projects</a></li><hr>
+      <li><a href="#">Careers</a></li><hr>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+  </aside>
+
+   <div class="whitecon"><img src="image\logo.jpg" width="105px"></div>
+
+    <div class="contain1">
+
+    <h3 class="gold">Welcome To Real Estate Limited</h3>
+    <h1>WE PROVIDE REAL<br> 
+        ESTATE SOLUTIONS
+    </h1>
+
+    <P>With over two decades of experience in valuation and<br>
+       real estate consultancy, our team's proven track record<br>
+       of excellence assures you that we are fully equipped to<br>
+       meet your needs
+    </P>
+
+       <button type="submit">ABOUT US &#8594;</button>
+       &nbsp;&nbsp;&nbsp;
+       <button type="submit" class="but">PROJECTS &#8594</button>
+       </div>
+      
+    <img src="image\WhatsApp Image 2025-07-19 at 17.02.32_29e618ad.jpg" 
+    alt="estate" width="100%"><br>
+
+    <img src="image\WhatsApp Image 2025-07-19 at 17.17.09_363ea723.jpg" 
+    alt="estate" width="100%"><br>
+
+    <h3 class="text1">WHO ARE WE</h3>
+    <h1>We are Real estate<br>
+        management/development<br>
+        company in Nigeria . 
+    </h1>
+
+        <p>Dradrock is a real estate development, management,<br>
+           and consultancy firm committed to addressing Nigeria's<br>
+           housing deficit. We are here to create innovative<br>
+           solutions, deliver quality projects, and contribute to<br>
+           sustainable urban development, ensuring accessible and<br>
+           affordable housing for communities across the nation.
+        </p>
+
+       <div class="blue">
+            <iframe width="220" height="170"
+            src="https://www.youtube-nocookie.com/embed/60zMj-MZkGc?si=MK36u3yti_thby9D"
+            title="YouTube video player" frameborder="0" allow="accelerometer;
+            autoplay; clipboard-write; encrypted-media;gyroscope; picture-in-picture;
+            web-share" referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen class="curve"> 
+            </iframe>
+
+            <p>
+               +&nbsp;&nbsp; First class quality services.<br><br>
+               +&nbsp;&nbsp; Service with competitive services.<br><br>
+               +&nbsp;&nbsp; 24/7 Customer service support.<br><br>
+               +&nbsp;&nbsp; Customer Satisfaction.<br><br>
+               +&nbsp;&nbsp; Integrity.<br><br>
+            </p>
+
+            <hr><br>
+
+            <button type="submit">ABOUT MORE &#8594;</button><br>
+       </div>
+       
+       <div class="blue2">
+        <h4 class="text1">OUR SERVICES</h4>
+        <h2>We provide the best service for you...</h2><br>
+        <button type="submit">VIEW ALL SERVICES &#8594;</button><br>
+        
+        <div class="box1">
+         <div class="box">
+            <h2 class="boxtext1">Real Estate<br> Consultancy</h2>
+            <p class="boxtext2">We consult locally & internationally to<br><br>
+               client,including advisory services.
+           </p>
+         </div>
+        </div>
+       </div>
+        
+       <div class="longcontain">
+            <h4 class="roundboxtext1">FEATURED PROPERTIES</h4>
+            <h1 class="roundboxtext2">Our Properties</h1>
+            <div class="roundbox1">
+               <h1 class="insideboxtext">3 bedroom<br>Duplexes</h1>
+               <p class="insideboxtext2">Drainage, Road & Gated<br>House</p>
+            </div><br><br>
+
+            <div class="roundbox1">
+               <h1 class="insideboxtext">Apartments</h1>
+               <p class="insideboxtext2">Drainage, Road,<br>Surveillance Gated<br>House.</p>
+            </div><br><br>
+
+            <div class="roundbox1">
+               <h1 class="insideboxtext">Lands</h1>
+               <p class="insideboxtext2">Deed of Assignment and C<br> of O</p>
+            </div><br><br>
+
+            <div class="roundbox1">
+               <h1 class="insideboxtext">Completed storey<br> Building</h1>
+               <p class="insideboxtext2">Road, Drainage and<br> Gated House.</p>
+            </div><br><br>
+       </div>
+       
+       <div class="portcontainer">
+         <h4>PROJECT GALLERY</h4>
+         <h1>Our Portfolio</h1>
+         <button type="submit">VIEW ALL PROJECT &#8594;</button>
+          <div class="portbox"></div>
+          <div class="portbox1">
+             <p>Lekki</p>
+             <h2>Millinial Bay Towers</h2>
+          </div>
+       </div>
+        
+       <div class="uscontainer">
+         <div class="usbox1">
+            <iframe width="100" height="80" 
+                    src="https://www.youtube-nocookie.com/embed/60zMj-MZkGc?si=3QD_cr7qrECYKQpw"
+                    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
+                    clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="video1">
+            </iframe>
+         </div>
+
+         <h4 class="whychooseus">WHY CHOOSE US</h4>
+         <h1>Why Choose Dradrock</h1>
+
+       <p>At Dradrock Real Estate, We are dedicated to upholding<br>
+          the highest standards of excellence and integrity. With<br>
+          our experienced team, we bring expertise to every<br>
+          project, delivering comprehensive and quality services<br>
+          tailored to meet our clients' real estate needs.
+       </p>
+        <button type="submit" class="but21"><b>1</b></button>
+        <button type="submit" class="but22"><b>2</b></button>
+        <button type="submit" class="but22"><b>3</b></button>
+       
+       <hr>
+       <h1>Mission</h1>
+       <p>Dradrock is committed to using innovation and integrity<br>
+          in delivering high-end quality residence and commercial<br>
+          buildings in choice communities.
+       </p>
+       <div class="photobox">
+         <img src="image\mission.jpg" width="150px">
+         <h5 class="phototext">Commercial Services<br><br>
+             Residential Services<br><br>
+             Facility Services<br><br>
+             Construction Services<br><br>
+         </h5>
+       </div>
+        <div class="longcontain1">
+         <div class="smallbox1"></div>
+         <h1 class="classwhite">1.2K+</h1>
+         <p class="classwhite">Project Completed</p>
+         <div class="smallbox1"></div>
+         <h1 class="classwhite">1.1K.</h1>
+         <p class="classwhite">Team Members</p>
+         <div class="smallbox1"></div>
+         <h1 class="classwhite">1.5K+</h1>
+         <p class="classwhite">Clients</p>
+         <div class="smallbox1"></div>
+         <h1 class="classwhite">23+</h1>
+         <p class="classwhite">Awards</p>
+        </div>
+       </div>
+
+       <div class="dradrock">
+         <h4 class="dradrocktext">TEAM MEMBERS</h4>
+         <h1 class="dradrocktext">Dradrock Management Team</h1>
+         <div class="dradrockbox">
+         <div class="dradrockbox2">
+            <h1 class="dradrocktext">Agida Oladipo</h1>
+            <h4 class="dradrocktext1">MD/CEO</h4>
+         </div>
+         </div>
+       </div>
+       
+       <div class="testcontainer">
+         <h4 class="testtext">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            &nbsp;&nbsp;&nbsp;TESTIMONIALS</h4>
+         <h1 class="testtext">What our clients says..</h1>
+         <div class="testwhite">
+            <h1 class="movetext">Alao Taiwo</h1>
+            <h4 class="movetext1">Trader</h4>
+            <div class="insidetestwhite">
+               <p class="movetext2">"Dradrock is oe of the best in the industry,<br><br>
+                  thanks to their flexible payment options. i<br><br>
+                  recommend Dradrock to anyone who wants<br><br>
+                  to become a landowner but can't pay in full."
+               </p>
+            </div>
+         </div>
+       </div>
+
+
+       <div class="ourservicecontainer">
+         <div class="ourservicebox">
+          <h1 class="ourservicetext">Our Services</h1>
+
+       <p class="ourservicetext1">Our services include: land and housing property<br>
+          acquisition, sales, real estate trading, letting and<br>
+          leasing, property investment advice and<br>
+          consultancy, as well as property and facility<br>
+           management. Currently, we are actively involved<br>
+          in buying, selling, renting, and leasing various<br>
+          lands and buildings, making us your ideal choice<br>
+          for all your real estate needs.
+       </p>
+       </div>
+       
+       <h1 class="ourservicetext">We are always here for you!!</h1>  
+
+        <p class="ourservicetext1">We are your top choice for fast-developing lands at<br>
+           affordable prices. We are here to provide exceptional<br>
+           quality through our property development services. We<br>
+           specialize in: acquiring raw lands, securing legal<br>
+           documentation, estate layout and planning, estate<br>
+           development, as well as renovating and re-leasing<br>
+           existing buildings.
+       </p>    
+       </div>  
+
+       <div class="lastcontainer">
+         
+       
+
+       
+              <img src="image\realestate.jpg" width="200px">
+          <div class="lastinfotext">
+            <p>Dradrock Real Estate is a top real estate company<br>
+               offering expert property marketing, consulting, and<br>
+               development services to a wide range of clients in both<br>
+               the residential and commercial property sectors.
+            </p>
+
+            <h1>24/7 Support</h1>
+
+            +  +234 810 616 5750<br><br>
+            +  +234 818 241 4543<br><br>
+            +  info@dradrockng.com<br><br>
+            +  support@dradrockng.com<br>
+
+            <h1>Quick Links</h1>
+
+            +  Home<br><br>
+            +  About Us<br><br>
+            +  Services<br><br>
+            +  Careers<br><br>
+            +  Contact Us
+
+            <h1>Our Gallery</h1>
+            <img src="image\estate1.jpg" width="170px" height="170px">
+            <img src="image\estate2.jpg" width="170px" height="170px"><br>
+            <img src="image\estate3.jpg" width="170px" height="170px">
+            <img src="image\estate4.jpg" width="170px" height="170px">
+            </div>
+            </div>
+
+            <div class="copyright">
+               <h4 class="copyrighttext">Copyright &copy; 2024 By <b style="color: yellow;"> Dradrock Real Estate Ltd. </b> All<br>
+               Right Reserved.</h4>
+            </div>
+
+            <script>
+                           const toggle = document.getElementById('menu-toggle');
+            const sidebar = document.getElementById('sidebar');
+            const links = document.querySelectorAll('.sidebar-links a');
+
+            // Toggle sidebar open/close
+            toggle.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            });
+
+            // Handle active link change
+            links.forEach(link => {
+            link.addEventListener('click', function () {
+               // Remove active class from all links
+               links.forEach(l => l.classList.remove('active'));
+               // Add active class to clicked link
+               this.classList.add('active');
+               // Optionally close sidebar on mobile after click
+               sidebar.classList.remove('open');
+            });
+            });
+            </script>
+         
+</body>
+</html>
